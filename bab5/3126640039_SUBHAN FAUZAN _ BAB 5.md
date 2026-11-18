@@ -10,8 +10,6 @@ Disusun untuk Memenuhi Matakuliah Workshop DevOps
 
 Oleh :
 
-![image](images/image1.png)
-
 ![image](images/image2.png)
 
 ![image](images/image3.png)
