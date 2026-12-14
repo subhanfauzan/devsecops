@@ -1,0 +1,52 @@
+name: Repository Hygiene & Link Check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify README links and chapter image references
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, urllib.parse, sys
+
+          root = pathlib.Path(".")
+          errors = []
+
+          readme = (root / "README.md").read_text(encoding="utf-8")
+          for match in re.finditer(r"\[[^\]]+\]\(([^)]+)\)", readme):
+              target = match.group(1)
+              if target.startswith(("http://", "https://", "#")):
+                  continue
+              decoded = urllib.parse.unquote(target.split("#", 1)[0])
+              if not (root / decoded).exists():
+                  errors.append(f"README broken link: {target}")
+
+          for md in sorted(root.glob("bab*/*.md")):
+              text = md.read_text(encoding="utf-8")
+              for match in re.finditer(r"!\[[^\]]*\]\(([^)]+)\)", text):
+                  img = urllib.parse.unquote(match.group(1))
+                  if not (md.parent / img).exists():
+                      errors.append(f"{md}: missing image {img}")
+
+          if errors:
+              print("\n".join(errors))
+              sys.exit(1)
+          print("All README links and chapter image references are valid.")
+          PY
+
+      - name: Check for forbidden secret files
+        run: |
+          if git ls-files | grep -E '(^|/)\.env($|\.)|\.(pem|key)$'; then
+            echo "Forbidden secret file detected in git index!"
+            exit 1
+          fi
+          echo "No forbidden secret files found."
