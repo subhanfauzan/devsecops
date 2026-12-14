@@ -22,7 +22,7 @@ Repositori dokumentasi laporan praktikum dan proyek mata kuliah **Workshop DevOp
 | 3 | Jaringan, Volume, Bind Mount, `tmpfs`, dan Dockerfile | [BAB 3 (.md)](bab3/3126640039_SUBHAN%20FAUZAN%20_%20BAB%203.md) | [BAB 3 (.pdf)](bab3/3126640039_SUBHAN%20FAUZAN%20_%20BAB%203.pdf) |
 | 4 | Web Service Container: Apache, Nginx, Reverse Proxy, dan TLS | [BAB 4 (.md)](bab4/3126640039_SUBHAN%20FAUZAN%20_%20BAB%204.md) | [BAB 4 (.pdf)](bab4/3126640039_SUBHAN%20FAUZAN%20_%20BAB%204.pdf) |
 | 5 | Database Service & Persistent Storage di Docker | [BAB 5 (.md)](bab5/3126640039_SUBHAN%20FAUZAN%20_%20BAB%205.md) | [BAB 5 (.pdf)](bab5/3126640039_SUBHAN%20FAUZAN%20_%20BAB%205.pdf) |
-| 6 | Centralized Logging & Observability | [BAB 6 (.md)](bab6/3126640039_SUBHAN%20FAUZAN%20_%20BAB%206.md) | [BAB 6 (.pdf)](bab6/3126640039_SUBHAN%20FAUZAN%20_%20BAB%206.pdf) |
+| 6 / PMB | Centralized Logging & Observability (PMB) | [BAB 6 / PMB (.md)](bab6/3126640039_SUBHAN%20FAUZAN%20_%20BAB%206.md) | [BAB 6 / PMB (.pdf)](bab6/3126640039_SUBHAN%20FAUZAN%20_%20BAB%206.pdf) |
 | 7 | Hardening Infrastruktur dan Deployment Staging | [BAB 7 (.md)](bab7/3126640039_SUBHAN%20FAUZAN%20_%20BAB%207.md) | [BAB 7 (.pdf)](bab7/3126640039_SUBHAN%20FAUZAN%20_%20BAB%207.pdf) |
 | 8 | DAST (OWASP ZAP), Audit Logging, Verifikasi Rilis, dan Go-Live | [BAB 8 (.md)](bab8/3126640039_SUBHAN%20FAUZAN%20_%20BAB%208.md) | [BAB 8 (.pdf)](bab8/3126640039_SUBHAN%20FAUZAN%20_%20BAB%208.pdf) |
 | 9 | Identity and Access Management (IAM): Keycloak, OIDC, PKCE `S256`, dan RBAC | [BAB 9 (.md)](bab9/3126640039_SUBHAN%20FAUZAN%20_%20BAB%209.md) | [BAB 9 (.pdf)](bab9/3126640039_SUBHAN%20FAUZAN%20_%20BAB%209.pdf) |
@@ -48,7 +48,7 @@ Studi kasus yang digunakan pada rangkaian praktikum adalah **Axon** — aplikasi
 ├── bab3/                # Laporan Bab 3 (.md, .pdf)
 ├── bab4/                # Laporan Bab 4 (.md, .pdf, images/)
 ├── bab5/                # Laporan Bab 5 (.md, .pdf, images/)
-├── bab6/                # Laporan Bab 6 (.md, .pdf, images/)
+├── bab6/                # Laporan Bab 6 / PMB (.md, .pdf, images/)
 ├── bab7/                # Laporan Bab 7 (.md, .pdf, images/)
 ├── bab8/                # Laporan Bab 8 (.md, .pdf, images/)
 ├── bab9/                # Laporan Bab 9 (.md, .docx, .pdf, images/)
